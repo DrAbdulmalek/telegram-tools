@@ -5,6 +5,25 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.3.0] — 2026-11-30
+
+### Added — كتالوج مصادر الاستكشاف المُتحقق
+
+- **كتالوج مصادر منتقى** (`configs/sources_catalog.json` +
+  `docs/SOURCES_CATALOG.md`): 6 قنوات/مجموعات/بوتات مُتحققة حياً (HTTP 200
+  مع معاينة t.me في 2026-11-30) تخدم مسارات الأداة: اكتشاف مدونات NLP
+  (`@opendatascience`، `@kdnuggets`)، تطوير بوت الترجمة (`@bottalk`)،
+  ومراجع ترجمة فورية (`@tgtranslatorbot`، `@am_translationbot`،
+  `@ytranslatebot`).
+- **مدقق الكتالوج** (`scripts/validate_sources.py`): فحص بنية offline
+  (الحقول، صيغة المقابد، اتساق الروابط، التكرار) + تحقق حي اختياري `--live`
+  ضد t.me بفاصل لطيف بين الطلبات.
+- **اختبارات offline** (`tests/test_sources_catalog.py`): بنية الكتالوج،
+  تفرّد المقابض، تزامن جدول الوثائق مع JSON، ورفض المدقق لكتالوج مكسور.
+- **المنهجية:** المقابد منتقاة من فهرس TGrpg/awesome-telegram (معلومات
+  فقط — الفهرس CC BY-NC-ND فلم تُنسخ أوصافه)؛ الأوصاف نصوص أصلية من
+  معاينات t.me العامة؛ رُفض >99% من الفهرس لعدم الصلة بمسار EN↔AR الطبي.
+
 ## [1.2.1] — 2026-07-31
 
 ### Fixed — Copy tab "❌ غير متصل" despite successful login
