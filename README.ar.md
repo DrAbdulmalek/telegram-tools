@@ -134,6 +134,28 @@ tg-tools process --input ./corpus --output ./processed
 
 ---
 
+## 🔎 كتالوج مصادر الاستكشاف
+
+كتالوج **مُنتقى ومُتحقق منه حياً** من قنوات/مجموعات/بوتات تيليجرام التي تخدم
+مسارات هذه الأداة: اكتشاف مدونات للاستخراج، تطوير البوتات، ومراجع الترجمة
+الفورية:
+
+- البيانات: [configs/sources_catalog.json](configs/sources_catalog.json)
+- المنهجية والمبررات: [docs/SOURCES_CATALOG.md](docs/SOURCES_CATALOG.md)
+
+```bash
+python scripts/validate_sources.py         # فحص البنية (offline — آمن لCI)
+python scripts/validate_sources.py --live  # + تحقق حي من t.me
+```
+
+الانتقاء صارم: المصادر من فهرس
+[TGrpg/awesome-telegram](https://github.com/TGrpg/awesome-telegram) (المقابد
+فقط — معلومات؛ الفهرس CC BY-NC-ND فلم تُنسخ نصوصه)، وكل وصف كُتب من معاينة
+t.me العامة للمدخل نفسه، ورُفض أكثر من 99% من الفهرس لعدم الصلة (كريبتو
+وقنوات صينية بالأساس). اختبارات آلية تضمن تزامن JSON مع جدول الوثائق.
+
+---
+
 ## 🛡️ الأمان
 
 - **لا تشارك أبداً** `API_ID` أو `API_HASH` أو `SESSION_STRING`

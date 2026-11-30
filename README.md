@@ -294,6 +294,29 @@ python training/train_ocr.py --model microsoft/trocr-base-handwritten
 
 ---
 
+## 🔎 Discovery Sources Catalog
+
+A curated, **live-verified** catalog of Telegram channels/groups/bots that
+serve this toolkit's workflows — corpora discovery for Extract, bot
+development, and instant-translation references:
+
+- Data: [configs/sources_catalog.json](configs/sources_catalog.json)
+- Methodology & rationale: [docs/SOURCES_CATALOG.md](docs/SOURCES_CATALOG.md)
+
+```bash
+python scripts/validate_sources.py         # offline schema check (CI-safe)
+python scripts/validate_sources.py --live  # + reachability check against t.me
+```
+
+Selection is strict: entries come from the
+[TGrpg/awesome-telegram](https://github.com/TGrpg/awesome-telegram) index
+(handles only — facts; the index is CC BY-NC-ND so no text was copied), each
+description is written from the entry's own public t.me preview, and >99% of
+the index was rejected as irrelevant (crypto/Chinese-focused). Tests keep the
+JSON and the docs table in sync.
+
+---
+
 ## 🛡️ Security Notes
 
 - **Never share** your `API_ID`, `API_HASH`, or `SESSION_STRING`

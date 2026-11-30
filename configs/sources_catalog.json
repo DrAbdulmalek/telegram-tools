@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "updated": "2026-11-30",
+  "purpose": "كتالوج مصادر تيليجرام المُنتقاة التي تخدم مسارات هذه الأداة: اكتشاف مدونات (corpora)، تطوير البوتات، ومراجع الترجمة الفورية — يغذي أداة الاستخراج (Extract) ومستودع medical-translation-bot.",
+  "provenance": "المقابد (handles) منتقاة من فهرس TGrpg/awesome-telegram — الأسماء والمقابد معلومات factual غير خاضعة للحقوق؛ الفهرس نفسه مرخّص CC BY-NC-ND 4.0 فلم تُنسخ منه أوصاف.",
+  "description_method": "كل وصف عربي نص أصلي كُتب من معاينة t.me العامة للقناة/البوت نفسها (og:title + og:description) بتاريخ التحقق أدناه.",
+  "sources": [
+    {
+      "handle": "opendatascience",
+      "url": "https://t.me/opendatascience",
+      "kind": "channel",
+      "title": "Data Science by ODS.ai 🦜",
+      "lang": "en",
+      "category": "data-science",
+      "relevance": "corpora-nlp",
+      "note_ar": "أول قناة علوم بيانات على تلغرام (مجتمع ODS.ai) — تغطية تقنية للذكاء الاصطناعي والبيانات الضخمة وتعلم الآلة والإحصاء. مفيدة لرصد مجموعات البيانات وتقنيات معالجة اللغة التي تغذي مسار الاستخراج والمواءمة.",
+      "subscribers_hint": "37.8K",
+      "verified_at": "2026-11-30"
+    },
+    {
+      "handle": "kdnuggets",
+      "url": "https://t.me/kdnuggets",
+      "kind": "channel",
+      "title": "AI, Data Science, Machine Learning & IOT",
+      "lang": "en",
+      "category": "data-science",
+      "relevance": "corpora-nlp",
+      "note_ar": "منشورات مجتمع علماء البيانات الأكبر عالمياً (KDnuggets) — مقالات تعلم عميق وذكاء اصطناعي وأدوات. مرجع متابعة اتجاهات NLP وتقنيات التنظيف والمعالجة المسبقة المستخدمة في tab المعالجة.",
+      "subscribers_hint": "22.9K",
+      "verified_at": "2026-11-30"
+    },
+    {
+      "handle": "bottalk",
+      "url": "https://t.me/bottalk",
+      "kind": "group",
+      "title": "Telegram Bot Talk",
+      "lang": "en",
+      "category": "bot-dev",
+      "relevance": "bot-development",
+      "note_ar": "مجتمع شبه رسمي لمناقشة تطوير بوتات تلغرام (بالإنجليزية، بتنظيم صارم للموضوع). مفيد عند تطوير medical-translation-bot وحل مشكلات حدود API والفلوود.",
+      "subscribers_hint": "27.2K",
+      "verified_at": "2026-11-30"
+    },
+    {
+      "handle": "tgtranslatorbot",
+      "url": "https://t.me/tgtranslatorbot",
+      "kind": "bot",
+      "title": "Translator",
+      "lang": "en",
+      "category": "translation-bot",
+      "relevance": "instant-translation",
+      "note_ar": "بوت ترجمة رسائل المجموعات تلقائياً (مفتوح المصدر، المطوّر @Dubzer). مرجع مقارنة لنمط الترجمة الفورية داخل المجموعات عند تصميم بوت الترجمة الطبية.",
+      "subscribers_hint": "25.8K",
+      "verified_at": "2026-11-30"
+    },
+    {
+      "handle": "am_translationbot",
+      "url": "https://t.me/am_translationbot",
+      "kind": "bot",
+      "title": "Language Translation Bot",
+      "lang": "en",
+      "category": "translation-bot",
+      "relevance": "instant-translation",
+      "note_ar": "بوت ترجمة عامة من أي لغة إلى أي لغة داخل المحادثات — مناسب لاختبارات مقارنة سريعة لجودة المحركات قبل اعتماد محرك في translation-core.",
+      "subscribers_hint": "10.8K",
+      "verified_at": "2026-11-30"
+    },
+    {
+      "handle": "ytranslatebot",
+      "url": "https://t.me/ytranslatebot",
+      "kind": "bot",
+      "title": "Yandex Translate",
+      "lang": "en",
+      "category": "translation-bot",
+      "relevance": "instant-translation",
+      "note_ar": "بوت Yandex Translate الرسمي — ترجمة فورية للرسائل بأي لغة، من أنشط البوتات في فئته. مرجع مقارنة إضافي للمحركات الفورية.",
+      "subscribers_hint": "42.9K",
+      "verified_at": "2026-11-30"
+    }
+  ],
+  "excluded_summary": "فهرس المصدر (~1200 مدخلاً) كريبتو وقنوات صينية بالأساس وغير صلة بمسار EN↔AR الطبي هنا؛ رُفضت أيضاً قنوات كتب وصينية المحتوى رغم تصنيفها «كتب» (مثل goreading — وصفها الرسمي بالصينية). الانتقاء صارم: ما لا يخدم الاستخراج/المواءمة/النشر لا يدخل."
+}
