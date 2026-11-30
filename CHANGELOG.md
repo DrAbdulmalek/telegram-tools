@@ -5,6 +5,25 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.4.0] — 2026-11-30
+
+### Added — بحث اكتشافي في القنوات العامة عبر CSE المملوك للمشروع
+
+- **`tg-tools search`** (`src/telegram_tools/discovery/cse_search.py`):
+  بحث في القنوات العامة عبر Google Programmable Search JSON API بمحرك
+  المالك (`cx=006368593537057042503:efxu7xprihg`) — تبعيات صفرية
+  (stdlib فقط، بلا Telethon)، والمفتاح من `GOOGLE_CSE_API_KEY` حصراً
+  (لا يُكتب في الكود ولا الإعدادات).
+- **استخراج المرشحين:** مقابد من روابط `t.me[/s/]<user>` و`@user` في
+  المقتطفات، مع استبعاد مسارات غير القنوات والمعرفات الرقمية وإزالة
+  التكرار مع الحفاظ على الترتيب.
+- **بوابة أحادية الاتجاه:** مخرجات البحث «مرشحون» فقط — الكتالوج لا
+  يقبلها إلا عبر التحقق الحي (`validate_sources.py --live`)؛ وُثّق
+  المسار في docs/SOURCES_CATALOG.md وREADMEين.
+- **10 اختبارات offline** (نقطة النقل مُستبدلة): المفتاح، معاملات
+  الطلب، الترقيم، الفلاتر، الخط الكامل.
+- إصلاح انجراف الإصدار: `__version__` كان 1.2.1 بعد إصدار 1.3.0.
+
 ## [1.3.0] — 2026-11-30
 
 ### Added — كتالوج مصادر الاستكشاف المُتحقق

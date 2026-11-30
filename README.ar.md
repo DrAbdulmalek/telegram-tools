@@ -154,6 +154,23 @@ python scripts/validate_sources.py --live  # + تحقق حي من t.me
 t.me العامة للمدخل نفسه، ورُفض أكثر من 99% من الفهرس لعدم الصلة (كريبتو
 وقنوات صينية بالأساس). اختبارات آلية تضمن تزامن JSON مع جدول الوثائق.
 
+### خط الإنتاج: بحث → مرشحون → تحقق → كتالوج (v1.4.0)
+
+اكتشاف القنوات العامة يتم عبر
+[محرك Google Programmable Search الخاص بالمشروع](https://cse.google.com/cse?cx=006368593537057042503:efxu7xprihg)
+(واجهة CSE JSON، stdlib فقط — بلا Telethon):
+
+```bash
+export GOOGLE_CSE_API_KEY=...          # من Google Cloud، واجهة Custom Search API
+tg-tools search "arabic medical books channel" --num 10
+```
+
+يُرجع الأمر النتائج + `candidate_handles` مستخرجة من روابط `t.me/...`
+ومقابد `@` في المقتطفات (مع استبعاد joinchat/addstickers والمعرفات
+الرقمية). المرشحون **ليسوا مخرجاً موثوقاً** — الكتالوج لا يقبل إلا ما
+يتجاوز التحقق الحي من t.me (`scripts/validate_sources.py --live`)؛
+البحث يقترح والتحقق يُجيز.
+
 ---
 
 ## 🛡️ الأمان

@@ -315,6 +315,24 @@ description is written from the entry's own public t.me preview, and >99% of
 the index was rejected as irrelevant (crypto/Chinese-focused). Tests keep the
 JSON and the docs table in sync.
 
+### Pipeline: search → candidates → verify → catalog (v1.4.0)
+
+Public-channel discovery runs through the project's own
+[Google Programmable Search engine](https://cse.google.com/cse?cx=006368593537057042503:efxu7xprihg)
+(CSE JSON API, stdlib-only — no Telethon involved):
+
+```bash
+export GOOGLE_CSE_API_KEY=...          # Google Cloud, Custom Search API
+tg-tools search "arabic medical books channel" --num 10
+```
+
+The command returns results + `candidate_handles` extracted from
+`t.me/...` links and `@handles` in snippets (joinchat/addstickers paths and
+numeric IDs are excluded). Candidates are **not** trusted output — the
+catalog still only accepts entries that pass live t.me verification
+(`scripts/validate_sources.py --live`), keeping search → suggest → verify →
+catalog a one-way gate.
+
 ---
 
 ## 🛡️ Security Notes
