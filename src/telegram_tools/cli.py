@@ -8,14 +8,17 @@ Subcommands
   forward   Bypass 'Restrict Saving' via Download-Upload
   extract   Build a corpus from a channel's history
   process   Clean + segment an extracted Arabic corpus
+  search    Discover public channels via the project's Google CSE
   login     Interactive login + export SESSION_STRING
 
 Environment variables
 ---------------------
-  TG_API_ID      Telegram API ID
-  TG_API_HASH    Telegram API Hash
-  TG_PHONE       Phone number (for `login`)
-  TG_SESSION     Optional StringSession contents (skips login)
+  TG_API_ID         Telegram API ID
+  TG_API_HASH       Telegram API Hash
+  TG_PHONE          Phone number (for `login`)
+  TG_SESSION        Optional StringSession contents (skips login)
+  GOOGLE_CSE_API_KEY  Google Custom Search API key (for `search`)
+  GOOGLE_CSE_CX       Optional CSE engine ID override (for `search`)
 
 Examples
 --------
@@ -40,6 +43,7 @@ from .core.copier import CopierConfig, TelegramCopier
 from .core.extractor import TelegramExtractor
 from .core.forwarder import ForwardConfig, TelegramForwarder
 from .core.preprocess import CorpusProcessor
+from .discovery.cse_search import DEFAULT_CX, CSESearch, DiscoveryError
 from .utils.auth import get_credentials_from_env, prompt_credentials
 
 
@@ -248,6 +252,40 @@ def cmd_process(args: argparse.Namespace) -> int:
     return 0
 
 
+# ─── search ─────────────────────────────────────────────────
+
+
+def cmd_search(args: argparse.Namespace) -> int:
+    """بحث اكتشافي في القنوات العامة عبر CSE — بلا عميل تيليجرام.
+
+    يقترح مقابد مرشحة من نتائج البحث؛ الترخيص النهائي للكتالوج يبقى
+    لـ scripts/validate_sources.py --live (البحث يقترح والتحقق يُجيز).
+    """
+    try:
+        engine = CSESearch(
+            cx=args.cx or os.environ.get("GOOGLE_CSE_CX") or DEFAULT_CX
+        )
+        hits = engine.search(args.query, num=args.num)
+        candidates = engine.candidate_handles(hits)
+    except DiscoveryError as e:
+        print(f"ERROR: {e}")
+        return 1
+    payload = {
+        "query": args.query,
+        "results": [
+            {"title": h.title, "link": h.link, "snippet": h.snippet}
+            for h in hits
+        ],
+        "candidate_handles": candidates,
+        "next_step": (
+            "المرشحون غير موثوقين بعد — شغّل scripts/validate_sources.py --live "
+            "على أي مقبض قبل إضافته إلى configs/sources_catalog.json"
+        ),
+    }
+    print(json.dumps(payload, indent=2, ensure_ascii=False))
+    return 0
+
+
 # ─── Argument parser ────────────────────────────────────────
 
 
@@ -312,6 +350,24 @@ def build_parser() -> argparse.ArgumentParser:
     p_proc.add_argument("--min-arabic", type=float, default=0.5)
     p_proc.add_argument("--fuzzy-threshold", type=float, default=0.9)
     p_proc.set_defaults(func=cmd_process, is_async=False)
+
+    # search (CSE — اكتشاف القنوات العامة، بلا عميل تيليجرام)
+    p_search = sub.add_parser(
+        "search",
+        help="Search public channels via the project's Google CSE engine",
+    )
+    p_search.add_argument(
+        "query", help="Free-text query, e.g. 'arabic medical books channel'"
+    )
+    p_search.add_argument(
+        "--num", type=int, default=10, help="Results per page (1-10)"
+    )
+    p_search.add_argument(
+        "--cx",
+        default=None,
+        help="CSE engine ID (default: GOOGLE_CSE_CX env or the project engine)",
+    )
+    p_search.set_defaults(func=cmd_search, is_async=False)
 
     return parser
 
