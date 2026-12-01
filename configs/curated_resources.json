@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "updated": "2026-12-01",
+  "purpose": "كتالوج موارد مُنتقاة من قائمة المالك (رسالة 2026-12-01): أدوات ويب مجانية، منصات نماذج ذكاء اصطناعي بواجهات موحدة، ومشاريع مفتوحة المصدر قابلة للاستضافة الذاتية — مرجع تشغيلي لأدوات هذا المستودع وفريق المالك، وليس فهرساً شاملاً.",
+  "provenance": "الروابط مرسلة من المالك نصاً (رسالة 2026-12-01) وهي معلومات factual غير خاضعة للحقوق؛ كل وصف عربي نص أصلي كُتب في هذا المستودع ولم يُنسخ من أي مصدر. كل رابط نُسخ حرفياً كما ورد أو وُثّق برابطه الرسمي المعروف، ثم فُحص حياً (HTTP GET/HEAD) بتاريخ verified_at المدوّن.",
+  "excluded_summary": "رُفضت من قائمة المالك: رابطا منشورَي فيسبوك (منشورات وليست موارد)، وثيقة Google Docs خاصة محتواها غير قابل للتحقق، ومفتاح API مذكور في الرسالة (لا يُكتب المفتاح في أي ملف — يُدار عبر متغيرات بيئة فقط)، ومجلد Google Drive الخاص بالكتب (مدخل مهمة تشغيلية لخط أنابيب الكتب، وليس مورداً ثابتاً). دُمجت القائمتان المكررتان (n8n وCal.com وSupabase وPenpot وAppFlowy وردت مرتين).",
+  "categories": [
+    {
+      "id": "web-tools",
+      "title_ar": "أدوات ويب مجانية",
+      "items": [
+        {"name": "Cobalt", "url": "https://cobalt.tools", "note_ar": "تنزيل الفيديوهات من المنصات دون إعلانات أو برمجيات خبيثة.", "verified_at": "2026-12-01"},
+        {"name": "Photopea", "url": "https://photopea.com", "note_ar": "بديل مجاني كامل لـ Photoshop يعمل من المتصفح بصيغة PSD.", "verified_at": "2026-12-01"},
+        {"name": "Temp Mail", "url": "https://temp-mail.org", "note_ar": "بريد إلكتروني مؤقت للاشتراكات دون كشف البريد الأساسي.", "verified_at": "2026-12-01"},
+        {"name": "TinyWow", "url": "https://tinywow.com", "note_ar": "أكثر من 100 أداة مجانية: PDF، صور، فيديو، نصوص.", "verified_at": "2026-12-01"},
+        {"name": "Internet Archive", "url": "https://archive.org", "note_ar": "أرشيف الويب والمواد القديمة: Wayback Machine ووسائط وكتب.", "verified_at": "2026-12-01"},
+        {"name": "Project Gutenberg", "url": "https://gutenberg.org", "note_ar": "آلاف الكتب المجانية ذات حقوق الملكية المنتهية.", "verified_at": "2026-12-01"},
+        {"name": "AlternativeTo", "url": "https://alternativeto.net", "note_ar": "بدائل مجانية ومفتوحة لأي برنامج مدفوع بتقييمات المستخدمين.", "verified_at": "2026-12-01"},
+        {"name": "WolframAlpha", "url": "https://wolframalpha.com", "note_ar": "حل المسائل الرياضية والعلوم خطوة بخطوة.", "verified_at": "2026-12-01"},
+        {"name": "Remove.bg", "url": "https://remove.bg", "note_ar": "إزالة خلفية الصور آلياً بدقة عالية.", "verified_at": "2026-12-01"},
+        {"name": "Cleanup.pictures", "url": "https://cleanup.pictures", "note_ar": "حذف العناصر غير المرغوبة من الصور بالفرشاة.", "verified_at": "2026-12-01"},
+        {"name": "Unscreen", "url": "https://unscreen.com", "note_ar": "إزالة خلفية الفيديو دون أخضر-سكرين.", "verified_at": "2026-12-01"},
+        {"name": "Squoosh", "url": "https://squoosh.app", "note_ar": "ضغط الصور وتحويل صيغها محلياً في المتصفح من Google.", "verified_at": "2026-12-01"},
+        {"name": "Excalidraw", "url": "https://excalidraw.com", "note_ar": "رسم مخططات ورسوم بيانية بأسلوب يدوي تعاوني.", "verified_at": "2026-12-01"},
+        {"name": "Flightradar24", "url": "https://flightradar24.com", "note_ar": "تتبع الطائرات الحية على خريطة عالمية.", "verified_at": "2026-12-01"},
+        {"name": "Have I Been Pwned", "url": "https://haveibeenpwned.com", "note_ar": "التحقق من تسريب بياناتك أو بريدك في اختراقات معروفة.", "verified_at": "2026-12-01"},
+        {"name": "VirusTotal", "url": "https://virustotal.com", "note_ar": "فحص الملفات والروابط بعشرات محركات الكشف دفعة واحدة.", "verified_at": "2026-12-01"},
+        {"name": "Radio Garden", "url": "https://radio.garden", "note_ar": "الاستماع إلى إذاعات العالم بالتدوير على الكرة الأرضية.", "verified_at": "2026-12-01"},
+        {"name": "Elicit", "url": "https://elicit.com", "note_ar": "بحث في الأبحاث العلمية بالذكاء الاصطناعي واستخلاص النتائج.", "verified_at": "2026-12-01"},
+        {"name": "Consensus", "url": "https://consensus.app", "note_ar": "البحث عن الإجماع العلمي حول سؤال عبر الأوراق المحكمة.", "verified_at": "2026-12-01"},
+        {"name": "SciSpace", "url": "https://scispace.com", "note_ar": "فهم الأوراق البحثية وتبسيط المصطلحات والمعادلات.", "verified_at": "2026-12-01"},
+        {"name": "Phind", "url": "https://phind.com", "note_ar": "محرك بحث للمبرمجين بإجابات برمجية مدعومة بالمصادر.", "verified_at": "2026-12-01"},
+        {"name": "ExplainShell", "url": "https://explainshell.com", "note_ar": "شرح كل جزء من أوامر Terminal قبل تنفيذها.", "verified_at": "2026-12-01"},
+        {"name": "tldraw", "url": "https://tldraw.com", "note_ar": "سبورة رسم لا نهائية سريعة للمخططات والأفكار.", "verified_at": "2026-12-01"},
+        {"name": "Downdetector", "url": "https://downdetector.com", "note_ar": "التحقق من تعطل الخدمات والمواقع عبر تقارير حية.", "verified_at": "2026-12-01"},
+        {"name": "TinEye", "url": "https://tineye.com", "note_ar": "البحث العكسي عن الصور ومصادرها وأول ظهور لها.", "verified_at": "2026-12-01"},
+        {"name": "Fast.com", "url": "https://fast.com", "note_ar": "اختبار سرعة الإنترنت من Netflix بسلاسة ودون إعلانات.", "verified_at": "2026-12-01"},
+        {"name": "Smallpdf", "url": "https://smallpdf.com", "note_ar": "تعديل وضغط وتحويل ملفات PDF من المتصفح.", "verified_at": "2026-12-01"},
+        {"name": "iLovePDF", "url": "https://ilovepdf.com", "note_ar": "دمج وتقسيم وتحويل ملفات PDF مجاناً.", "verified_at": "2026-12-01"},
+        {"name": "10 Minute Mail", "url": "https://10minutemail.com", "note_ar": "بريد مؤقت صالح 10 دقائق لتفعيل التسجيلات الفورية.", "verified_at": "2026-12-01"}
+      ]
+    },
+    {
+      "id": "ai-platforms",
+      "title_ar": "منصات نماذج الذكاء الاصطناعي",
+      "items": [
+        {"name": "ZenMux", "url": "https://zenmux.ai", "note_ar": "منصة وصول موحد لنماذج متقدمة؛ أعلنت تفعيل Claude Opus 4.6 تجريبياً بكوتا محدودة.", "verified_at": "2026-12-01"},
+        {"name": "Dahl Inference", "url": "https://inference.dahl.global", "note_ar": "واجهة متوافقة مع OpenAI API لنماذج GLM وDeepSeek وMiniMax — المفتاح يُدار في متغير بيئة ولا يُكتب هنا.", "verified_at": "2026-12-01"},
+        {"name": "EduMails Navigation", "url": "https://nav.edumails.cn", "note_ar": "فهرس عروض البريد الجامعي: أدوات AI وتخزين واشتراكات مخفضة تتحقق ببريد .edu.", "verified_at": "2026-12-01"}
+      ]
+    },
+    {
+      "id": "oss-alternatives",
+      "title_ar": "بدائل مفتوحة المصدر على GitHub",
+      "items": [
+        {"name": "Cal.com", "url": "https://github.com/calcom/cal.com", "note_ar": "بديل Calendly مفتوح المصدر لإدارة الحجوزات والمواعيد مع نسخ White-label.", "verified_at": "2026-12-01"},
+        {"name": "Plausible Analytics", "url": "https://github.com/plausible/analytics", "note_ar": "بديل Google Analytics يركز على الخصوصية دون تتبع أفراد.", "verified_at": "2026-12-01"},
+        {"name": "Ghost", "url": "https://github.com/TryGhost/Ghost", "note_ar": "منصة نشر ونشرة بريدية احترافية كبديل لـ Substack.", "verified_at": "2026-12-01"},
+        {"name": "n8n", "url": "https://github.com/n8n-io/n8n", "note_ar": "أتمتة سير العمل كبديل Zapier بمئات التكاملات واستضافة ذاتية بلا حدود.", "verified_at": "2026-12-01"},
+        {"name": "Supabase", "url": "https://github.com/supabase/supabase", "note_ar": "بديل Firebase: قاعدة بيانات ومصادقة وتخزين وواجهات في نظام واحد.", "verified_at": "2026-12-01"},
+        {"name": "Medusa", "url": "https://github.com/medusajs/medusa", "note_ar": "منصة تجارة إلكترونية مفتوحة كبديل Shopify لمتاجر مخصصة.", "verified_at": "2026-12-01"},
+        {"name": "AppFlowy", "url": "https://github.com/AppFlowy-IO/AppFlowy", "note_ar": "بديل Notion يحافظ على البيانات محلياً وبخصوصية كاملة.", "verified_at": "2026-12-01"},
+        {"name": "Coolify", "url": "https://github.com/coollabsio/coolify", "note_ar": "بديل Vercel وHeroku لاستضافة التطبيقات وإدارتها على خوادمك.", "verified_at": "2026-12-01"},
+        {"name": "Listmonk", "url": "https://github.com/knadh/listmonk", "note_ar": "بديل Mailchimp لإرسال النشرات بكميات كبيرة وتكلفة شبه صفرية.", "verified_at": "2026-12-01"},
+        {"name": "Penpot", "url": "https://github.com/penpot/penpot", "note_ar": "بديل Figma مفتوح المصدر للتصميم والتعاون مع خصوصية الملفات.", "verified_at": "2026-12-01"},
+        {"name": "LibreChat", "url": "https://github.com/danny-avila/LibreChat", "note_ar": "واجهة موحدة بديلة ChatGPT تدعم GPT وClaude وGemini وDeepSeek مع MCP.", "verified_at": "2026-12-01"},
+        {"name": "Open Generative AI", "url": "https://github.com/Anil-matcha/Open-Generative-AI", "note_ar": "بديل مفتوح لمنصات توليد الوسائط مع أكثر من 200 نموذج صور وفيديو.", "verified_at": "2026-12-01"},
+        {"name": "Open-LLM-VTuber", "url": "https://github.com/Open-LLM-VTuber/Open-LLM-VTuber", "note_ar": "شخصيات Live2D تتحدث صوتياً عبر أي نموذج لغوي محلي أو بعيد.", "verified_at": "2026-12-01"},
+        {"name": "Context Mode", "url": "https://github.com/mksglu/context-mode", "note_ar": "خفض استهلاك سياق وكلاء الذكاء الاصطناعي وتكلفة التوكنز بشكل كبير.", "verified_at": "2026-12-01"},
+        {"name": "Vibe Trading", "url": "https://github.com/HKUDS/Vibe-Trading", "note_ar": "وكيل تداول يحلل السوق وينفذ قرارات البيع والشراء آلياً.", "verified_at": "2026-12-01"},
+        {"name": "FinceptTerminal", "url": "https://github.com/Fincept-Corporation/FinceptTerminal", "note_ar": "بديل مفتوح لمحطات التحليل المالي: سوق واستثمار وبيانات اقتصادية.", "verified_at": "2026-12-01"},
+        {"name": "Toprank", "url": "https://github.com/nowork-studio/toprank", "note_ar": "حزمة SEO وSEM لـ Claude Code لتحليل السيو والإعلانات وتنفيذ المهام.", "verified_at": "2026-12-01"},
+        {"name": "Claude Ads", "url": "https://github.com/AgriciDaniel/claude-ads", "note_ar": "تحليل وتحسين الحملات الإعلانية عبر Google وMeta وTikTok وYouTube.", "verified_at": "2026-12-01"},
+        {"name": "Hyperframes", "url": "https://github.com/heygen-com/hyperframes", "note_ar": "تحويل HTML إلى فيديوهات تلقائياً على نطاق واسع.", "verified_at": "2026-12-01"},
+        {"name": "Agentic Inbox", "url": "https://github.com/cloudflare/agentic-inbox", "note_ar": "عميل بريد يعمل بوكلاء ذكاء اصطناعي على Cloudflare Workers دون تكلفة شهرية.", "verified_at": "2026-12-01"},
+        {"name": "Fooocus", "url": "https://github.com/lllyasviel/Fooocus", "note_ar": "بديل Midjourney يعمل محلياً لتوليد الصور بجودة عالية وبخطوات بسيطة.", "verified_at": "2026-12-01"},
+        {"name": "ComfyUI", "url": "https://github.com/comfyanonymous/ComfyUI", "note_ar": "أداة توليد صور احترافية بعقد مرئية تعتمد عليها استوديوهات فعلية.", "verified_at": "2026-12-01"},
+        {"name": "Ollama", "url": "https://github.com/ollama/ollama", "note_ar": "تشغيل نماذج لغوية على الجهاز محلياً دون إنترنت أو API مدفوع.", "verified_at": "2026-12-01"},
+        {"name": "OpenVoice", "url": "https://github.com/myshell-ai/OpenVoice", "note_ar": "استنساخ الأصوات من عشر ثوانٍ فقط مع دعم الاستخدام التجاري.", "verified_at": "2026-12-01"},
+        {"name": "Cline", "url": "https://github.com/cline/cline", "note_ar": "وكيل برمجة داخل VS Code يفهم الكود ويعدله وينشئ ميزات كاملة.", "verified_at": "2026-12-01"},
+        {"name": "WinApps", "url": "https://github.com/winapps-org/winapps", "note_ar": "تشغيل برامج Windows مثل Word وExcel وAdobe على لينكس كتطبيقات أصلية عبر VM.", "verified_at": "2026-12-01"},
+        {"name": "Scrapy", "url": "https://github.com/scrapy/scrapy", "note_ar": "إطار استخراج بيانات الويب بلغة Python: زحف ملايين الصفحات وتصدير JSON وCSV وXML.", "verified_at": "2026-12-01"}
+      ]
+    }
+  ]
+}

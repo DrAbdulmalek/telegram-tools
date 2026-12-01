@@ -213,3 +213,16 @@ tg-tools search "arabic medical books channel" --num 10
 | **المشكلات** | https://github.com/DrAbdulmalek/telegram-tools/issues |
 | **النقاشات** | https://github.com/DrAbdulmalek/telegram-tools/discussions |
 | **المؤلف** | [@DrAbdulmalekHusseini](https://t.me/DrAbdulmalekHusseini) |
+
+## 🧰 كتالوج الموارد المُنتقاة
+
+صندوق أدوات المالك **المُنتقى والمُتحقق منه حياً** — أدوات ويب مجانية،
+منصات نماذج ذكاء اصطناعي بواجهات موحدة، وبدائل مفتوحة المصدر قابلة للاستضافة
+الذاتية:
+
+- البيانات: [configs/curated_resources.json](configs/curated_resources.json)
+- المنهجية والمبررات: [docs/CURATED_RESOURCES.md](docs/CURATED_RESOURCES.md)
+
+```bash
+pytest tests/test_curated_resources.py  # فحص البنية والتفرد وغياب الأسرار (offline)
+```
