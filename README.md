@@ -376,3 +376,15 @@ Contributions are welcome! See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines
 | **Issues** | https://github.com/DrAbdulmalek/telegram-tools/issues |
 | **Discussions** | https://github.com/DrAbdulmalek/telegram-tools/discussions |
 | **Author** | [@DrAbdulmalekHusseini](https://t.me/DrAbdulmalekHusseini) |
+
+## 🧰 Curated Resources
+
+The owner's curated, **live-verified** toolbox — free web tools, unified
+AI-model platforms, and self-hostable open-source alternatives:
+
+- Data: [configs/curated_resources.json](configs/curated_resources.json)
+- Methodology & rationale: [docs/CURATED_RESOURCES.md](docs/CURATED_RESOURCES.md)
+
+```bash
+pytest tests/test_curated_resources.py  # offline schema/uniqueness/no-secrets checks
+```

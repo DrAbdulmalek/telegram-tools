@@ -5,6 +5,24 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.5.0] — 2026-12-01
+
+### Added — كتالوج الموارد المُنتقاة من المالك
+
+- **كتالوج موارد** (`configs/curated_resources.json` +
+  `docs/CURATED_RESOURCES.md`): 59 مورداً مُتحققاً حياً في 3 فئات —
+  29 أداة ويب مجانية، 3 منصات نماذج ذكاء اصطناعي، 27 مستودع GitHub
+  مفتوح المصدر. كل وصف عربي أصلي، وكل رابط فُحص بـHTTP بتاريخ
+  `verified_at`، والقائمتان المكررتان دُمجتا (5 مستودعات وردت مرتين).
+- **أمان الأسرار:** الرسالة الأصلية تضمنت مفتاح API مكتشف النشر؛ الكتالوج
+  لا يكتب أي مفتاح، واختبار مخصص يرفض أي نمط سر (`dahl_*`/`Bearer`/
+  `api_key=`) في JSON أو الوثيقة.
+- **اختبارات offline** (`tests/test_curated_resources.py`): البنية،
+  تفرد الروابط وصيغة HTTPS، تطابق الجداول الوثائقية مع JSON، دمج
+  التكرارات، وغياب الأسرار.
+- إصلاح انجراف إضافي: `pyproject.toml` كان 1.2.1 بعد إصدار 1.4.0 —
+  صار الإصداران متطابقين (1.5.0).
+
 ## [1.4.0] — 2026-11-30
 
 ### Added — بحث اكتشافي في القنوات العامة عبر CSE المملوك للمشروع
