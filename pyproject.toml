@@ -29,7 +29,7 @@ dependencies = [
     "telethon>=1.46.0",
     "gradio>=6.22.0,<7.0",
     "cryptg>=0.4.0",
-    "hachoir>=3.3.0",
+    "hachoir>=3.4.0",
     "huggingface_hub>=0.20.0",
 ]
 
